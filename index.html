@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>Jean Bartik</title>
+<style>
+.header{
+background:#1e3a8a;
+color:white;
+text-align: center;
+padding:40px
+}
+
+body{
+background: linear-gradient(180deg,#66D3FA,#D5F3FE);
+font-family: Times, sans-serif;
+margin:0;
+color:white;
+}
+
+img{
+border-radius:10px;
+display: block;
+margin: 0 auto;
+width:30%;
+height:auto;
+}
+
+.section{
+box-shadow:0 8px 24px rgba(0,0,0,0.3);
+margin:30px;
+border:1px solid #ccc;
+border-radius:8px;
+color:black;
+}
+
+.section h2{
+cursor:pointer;
+transition:0.3s;
+}
+
+.section h2:hover{
+background:#2563eb;
+}
+
+.section h2{
+margin:0;
+padding:15px;
+background:#3b82f6;
+color:white;
+}
+
+.content{
+transition:0.3s;
+display:none;
+padding:20px;
+background:white;
+line-height:1.7;
+}
+
+.active .content{
+display:block;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#1e3a8a;
+color:white;
+margin-top:40px;
+}
+
+</style>
+</head>
+<body>
+<div class="header">
+<h1>Jean Bartik</h1>
+<h2>Pionnière de la programmation informatique moderne</h2>
+</div>
+
+<div class="section">
+<h2 onclick="toggle(this)">Enfance et formation ⬇️ </h2>
+<div class="content">
+
+<p>
+Jean Bartik naît le 27 décembre 1924 dans le Missouri, aux États-Unis.
+Elle grandit dans une famille agricole à une époque où peu de femmes
+poursuivent des études scientifiques.
+</p>
+
+<p>
+Elle étudie les mathématiques à l’université Northwest Missouri State.
+À cette période, les mathématiques sont l’un des rares domaines scientifiques
+accessibles aux femmes.
+</p>
+
+<p>
+Pendant la Seconde Guerre mondiale,
+le gouvernement américain recrute des mathématiciens
+pour accélérer les calculs militaires.
+Jean est engagée comme « computer humain »,
+chargée d’effectuer des calculs balistiques complexes.
+</p>
+<img src="Jean-Bartik.jpg" alt="image Jean Bartik">
+<p>
+plus d'informations sur <a href="https://fr.wikipedia.org/wiki/Jean_Bartik" target="_blank">sa biographie complète.</a>
+</div>
+</div>
+
+
+<div class="section">
+<h2 onclick="toggle(this)">L'ENIAC ⬇️ </h2>
+<div class="content">
+<p>Quand l'ENIAC est conçu pour calculer des trajectoires balistiques, Jean est sélectionnée pour être une des premières programmeuses.</br> Elle fait ensuite partie de l'équipe chargée de transformer ENIAC en un ordinateur à programme enregistré.</br> Elle travaille ensuite sur les ordinateurs BINAC et UNIVAC I.</p>
+<img src="eniac-300x150.jpg" alt="ENIAC">
+<a href="https://fr.wikipedia.org/wiki/ENIAC"target="_blank"> découvrir l'ENIAC</a>
+</div>
+</div>
+
+<div class="section">
+<h2 onclick="toggle(this)">Ses récompenses ⬇️ </h2>
+<div class="content">
+<p>
+Au cours de sa carrière, Jean Bartik reçoit plusieurs distinctions
+reconnaissant son rôle fondamental dans l’histoire de l’informatique.
+</p>
+
+<ul>
+<li>
+Intronisée au <a href="https://en.wikipedia.org/wiki/List_of_Women_in_Technology_International_Hall_of_Fame_inductees" target="_blank">Women in Technology International Hall of Fame</a> en 1997
+</li>
+
+<li>
+Nommée <a href="https://fr.wikipedia.org/wiki/Fellow" target="_blank">Fellow</a> du Computer History Museum en 2008,
+une distinction réservée aux personnalités ayant marqué
+l’évolution de l’informatique
+</li>
+
+<li>
+En 2014, le CMS open-source <a href="https://fr.wikipedia.org/wiki/Drupal" target="_blank">Drupal</a> est renommé « Bartik »
+en son honneur
+</li>
+</ul>
+<img src="Drupal_CMS.jpg.webp" alt="logo drupal">
+</div>
+</div>
+
+<footer>
+Projet SNT - Histoire de l'informatique
+</footer>
+
+
+<script>
+
+function toggle(el){
+el.parentElement.classList.toggle("active");
+}
+
+function showInfo(date,text){
+document.getElementById("infoBox").innerHTML =
+"<h3>"+date+"</h3><p>"+text+"</p>";
+}
+
+</script>
+</html>
